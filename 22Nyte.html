@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>22nyte</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+
+      /* GIF di sfondo */
+      background: url("sfondo.gif") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.6); /* box semi-trasparente */
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      margin: 80px auto;
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin-top: 15px;
+      font-size: 26px;
+    }
+
+    .link {
+      display: block;
+      margin: 15px 0;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 20px;
+      color: white;
+      background: rgba(255, 255, 255, 0.15);
+      transition: 0.3s;
+    }
+
+    .link:hover {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img class="avatar" src="IMG_1645.jpg" alt="Avatar">
+    <h1>@22nyte</h1>
+
+    <a class="link" href="https://www.tiktok.com/@22nyte" target="_blank">🎵 TikTok</a>
+    <a class="link" href="https://discord.com/users/1146159778842808442" target="_blank">💬 Discord</a>
+  </div>
+
+  <!-- Musica -->
+  <audio id="music" autoplay loop>
+    <source src="yamal.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // Sblocca autoplay su alcuni browser
+    document.body.addEventListener("click", () => {
+      document.getElementById("music").play();
+    }, { once: true });
+  </script>
+</body>
+</html>
